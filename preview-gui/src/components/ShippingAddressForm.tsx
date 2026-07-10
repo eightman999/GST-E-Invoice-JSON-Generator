@@ -43,7 +43,25 @@ const ShippingAddressForm = ({ billData, handleChange }: ShippingFormProps) => {
       </div>
       <div className="col-5">
         <div className="row gx-0 mb-2">
-          <label className="col-5 px-4 d-flex justify-content-end" htmlFor="state">
+          <label
+            className="col-5 px-4 d-flex justify-content-end"
+            htmlFor="state"
+          >
+            GSTIN
+          </label>
+          <input
+            className="col-7 px-2"
+            required
+            onChange={handleChange}
+            name="ShipDtls.Gstin"
+            value={billData.ShipDtls?.Gstin}
+          ></input>
+        </div>
+        <div className="row gx-0 mb-2">
+          <label
+            className="col-5 px-4 d-flex justify-content-end"
+            htmlFor="state"
+          >
             State Code
           </label>
           <input
@@ -55,7 +73,10 @@ const ShippingAddressForm = ({ billData, handleChange }: ShippingFormProps) => {
           ></input>
         </div>
         <div className="row gx-0">
-          <label className="col-5 px-4 d-flex justify-content-end" htmlFor="pin">
+          <label
+            className="col-5 px-4 d-flex justify-content-end"
+            htmlFor="pin"
+          >
             Pin Code
           </label>
           <input

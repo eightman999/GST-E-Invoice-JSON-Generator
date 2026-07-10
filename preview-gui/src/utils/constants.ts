@@ -20,7 +20,7 @@ export const itemKeySet = new Set([
 ]);
 
 export const shippingDetails = {
-  Gstin: null,
+  Gstin: "",
   LglNm: "",
   TrdNm: null,
   Addr1: "",

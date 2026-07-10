@@ -23,6 +23,10 @@ const ShippingAddress = ({ ShipDtls }: ShippingDetailsProps) => {
         </div>
         <div className="col-5">
           <div className="col d-flex my-2">
+            <div className="col-4 px-3">GSTIN</div>
+            <div className="col px-2">: {ShipDtls?.Gstin}</div>
+          </div>
+          <div className="col d-flex my-2">
             <div className="col-4 px-3">State Code</div>
             <div className="col px-2">: {ShipDtls?.Stcd}</div>
           </div>
